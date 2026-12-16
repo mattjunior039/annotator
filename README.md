@@ -2,7 +2,18 @@
 
 A local-first image annotator under active development. The current build starts with a minimal workspace dashboard: create a named workspace, choose whether to password-protect it, then import and annotate its dataset. It is **not yet a complete or independently audited release**; use synthetic or non-sensitive data only.
 
-## Current features
+**Try it in your browser:** https://mattjunior039.github.io/annotator/ (nothing to install; images stay on your device unless you share or export them).
+
+## At a glance
+
+- Label images with boxes, polygons, line segments, masks, image labels and named keypoints.
+- Import YOLO (detection and segmentation), COCO and Pascal VOC; export those plus CSV and native JSON.
+- Local-first: each workspace is encrypted in browser storage (SQLite WASM on OPFS), with encrypted backups and restore. Data leaves only when you share, export or approve an AI request.
+- Optional AI help: a local RT-DETR model, your own vision-model API key, or a connected AI editor (VS Code Copilot over MCP) that proposes labels for you to review.
+- Share a workspace: collaborators send back annotation proposals that you approve.
+- Tested with Vitest and Playwright (Chromium) on synthetic fixtures.
+
+## Full feature list
 
 - Create separate named workspaces and reopen them from the dashboard. **Exit workspace** closes its workers and returns to the workspace list without deleting data.
 - Choose password protection when creating each workspace. Protected workspaces require their passphrase when reopened; no-password workspaces open automatically in this browser profile. Their key is stored locally, so they do not protect against someone with access to that profile.
