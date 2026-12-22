@@ -2,8 +2,7 @@
 
 These are standalone transport primitives, **not cloud sync or persistent sharing**.
 Nothing is wired into the application, workspace, sharing, deployment CSP, or OAuth
-UI. The sync requirements are currently in root `plan.md` (`docs/plan.md` is not
-present); `docs/persistent-sharing.md` describes the separate S3 invitation flow.
+UI. `docs/persistent-sharing.md` describes the separate S3 invitation flow.
 
 ## Boundary and use
 
